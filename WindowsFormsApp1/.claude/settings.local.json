@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Windows/Microsoft.NET/**)",
+      "Read(//c/Program Files/Microsoft Visual Studio/**)",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/MSBuild.exe\" \"C:/Users/LEEJH/source/repos/WindowsFormsApp1/WindowsFormsApp1/WindowsFormsApp1.csproj\")",
+      "Bash(start \"C:/Users/LEEJH/source/repos/WindowsFormsApp1/WindowsFormsApp1/bin/Debug/WindowsFormsApp1.exe\")",
+      "Bash(cmd.exe /c start \"\" \"C:\\\\Users\\\\LEEJH\\\\source\\\\repos\\\\WindowsFormsApp1\\\\WindowsFormsApp1\\\\bin\\\\Debug\\\\WindowsFormsApp1.exe\")",
+      "Bash(\"C:\\\\Users\\\\LEEJH\\\\source\\\\repos\\\\WindowsFormsApp1\\\\WindowsFormsApp1\\\\bin\\\\Debug\\\\WindowsFormsApp1.exe\")",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/MSBuild.exe\" \"C:/Users/LEEJH/source/repos/WindowsFormsApp1/WindowsFormsApp1/WindowsFormsApp1.csproj\" /t:Rebuild)",
+      "Bash(cmd.exe /c '\"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\" \"C:\\\\Users\\\\LEEJH\\\\source\\\\repos\\\\WindowsFormsApp1\\\\WindowsFormsApp1\\\\WindowsFormsApp1.csproj\" /t:Rebuild')",
+      "Bash(cmd.exe /c \"\\\\\"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\\\\\" \\\\\"C:\\\\Users\\\\LEEJH\\\\source\\\\repos\\\\WindowsFormsApp1\\\\WindowsFormsApp1\\\\WindowsFormsApp1.csproj\\\\\" /t:Rebuild\")",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/MSBuild.exe\" WindowsFormsApp1.csproj -t:Rebuild)",
+      "Bash(taskkill /F /IM WindowsFormsApp1.exe)",
+      "Bash(cmd.exe /c \"taskkill /F /IM WindowsFormsApp1.exe\")",
+      "Bash(cmd.exe /c taskkill /F /IM WindowsFormsApp1.exe)",
+      "Bash(cmd.exe /c tasklist)",
+      "Bash(findstr WindowsFormsApp1)",
+      "Bash(\"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\" \"C:\\\\Users\\\\LEEJH\\\\source\\\\repos\\\\WindowsFormsApp1\\\\WindowsFormsApp1\\\\WindowsFormsApp1.csproj\" /t:Rebuild)",
+      "Bash(python)",
+      "Bash(cat)",
+      "Bash(python /tmp/restore2.py)",
+      "Bash(python /tmp/restore3.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
